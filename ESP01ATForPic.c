@@ -3,7 +3,6 @@
 	Author:		Nihal
 	Date:		02/03/2025
 	Modified:	None
-	© Fanshawe College, 2025
 
 	Description:  ESP01 is TCP client, phone is server
 				Pic sends AT command over the UART and ESP response
